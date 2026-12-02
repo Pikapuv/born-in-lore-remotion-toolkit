@@ -129,11 +129,11 @@ export const BilStage: React.FC<{
   beat: BilBeat;
   frame: number;
   durationInFrames: number;
-  //** Optional camera scale / offset. */
+  /** Optional camera scale / offset. */
   camScale?: number;
   camX?: number;
   camY?: number;
-  //** Hide chapter stamp when another UI owns that role. */
+  /** Hide chapter stamp when another UI owns that role. */
   hideStamp?: boolean;
 }> = ({
   beat,
