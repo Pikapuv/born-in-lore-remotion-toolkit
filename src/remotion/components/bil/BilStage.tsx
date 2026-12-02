@@ -148,7 +148,7 @@ export const BilStage: React.FC<{
   const t = durationInFrames <= 1 ? 0 : frame / (durationInFrames - 1);
   const qf = qFrame(frame, 2);
 
-  // Subtle plate parallax + Newsreel camera punch
+  // Subtle plate parallax (+ optional camera punch via camScale/camX/camY)
   const panX = interpolate(t, [0, 1], [14, -22], clampOpts) + camX;
   const baseZoom = interpolate(t, [0, 1], [1.01, 1.045], clampOpts);
   const zoom = baseZoom * camScale;
