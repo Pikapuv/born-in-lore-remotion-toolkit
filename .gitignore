@@ -1,0 +1,40 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# misc
+.DS_Store
+*.pem
+*.log
+.DS_Store
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# typescript
+*.tsbuildinfo
+
+# Remotion / OS
+.remotion
+out/
+dist/
+build/
+
+# large rendered media (re-render locally)
+/public/outputs/videos/*
+!/public/outputs/videos/.gitkeep
+/public/outputs/images/*
+!/public/outputs/images/.gitkeep
+
+# agent / IDE noise
+.agent-transcripts/
+agent-transcripts/
+.cursor/projects/
+*.mkv
+
+tsbuildinfo
+*.tsbuildinfo
+

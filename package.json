@@ -1,0 +1,24 @@
+{
+  "name": "born-in-lore-remotion-toolkit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal Remotion toolkit for Born in Lore–style flat puppet videos (John Marston 15s cut).",
+  "scripts": {
+    "remotion": "remotion studio src/remotion/index.ts",
+    "remotion:render:john15": "remotion render src/remotion/index.ts BornAsJohn15 public/outputs/videos/born-as-john-15s.mp4",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.548",
+    "@remotion/media-utils": "^4.0.548",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "remotion": "^4.0.548"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  }
+}
